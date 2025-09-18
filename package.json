@@ -1,0 +1,72 @@
+{
+  "name": "myCyclingStats",
+  "version": "1.0.0",
+  "description": "Elevation-adjusted calorie burn calculator for cycling activities using GPX files and weather data",
+  "main": "index.js",
+  "bin": {
+    "cycling-calc": "./cli.js",
+    "ccalc": "./cli.js"
+  },
+  "scripts": {
+    "start": "node index-new.js --web",
+    "web": "node index-new.js --web",
+    "web-dev": "nodemon index-new.js --web",
+    "cli": "node cli.js",
+    "dev": "nodemon index-new.js --web",
+    "install-global": "npm install -g .",
+    "test": "echo \"Run tests from web/test/ folder\"",
+    "test-web": "echo \"Open http://localhost:8000/test/ after running npm run web\"",
+    "example": "node examples/example.js",
+    "test-config": "node web/test/test_config.js",
+    "test-args": "node web/test/test_new_args.js",
+    "init-db": "node init-db.js",
+    "init-db:force": "node init-db.js --force --verbose",
+    "create-db": "powershell -ExecutionPolicy Bypass -File create-db.ps1",
+    "create-db:force": "powershell -ExecutionPolicy Bypass -File create-db.ps1 -Force",
+    "create-db:bash": "bash create-db.sh",
+    "weather-api": "node manage-weather-api.js",
+    "weather-api:get": "node manage-weather-api.js get",
+    "weather-api:check": "node manage-weather-api.js check",
+    "weather-api:bash": "bash manage-weather-api.sh",
+    "config:bash": "bash manage-config.sh"
+  },
+  "keywords": [
+    "cycling",
+    "calories",
+    "gpx",
+    "elevation",
+    "fitness",
+    "tracking",
+    "weather"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "boxen": "^5.1.2",
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.3",
+    "commander": "^11.1.0",
+    "express": "^5.1.0",
+    "inquirer": "^8.2.6",
+    "multer": "^2.0.2",
+    "ora": "^5.4.1",
+    "sqlite3": "^5.1.7",
+    "xml2js": "^0.6.2"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HaikuZen/myCyclingStats.git"
+  },
+  "bugs": {
+    "url": "https://github.com/HaikuZen/myCyclingStats/issues"
+  },
+  "homepage": "https://github.com/HaikuZen/myCyclingStats#readme"
+}
